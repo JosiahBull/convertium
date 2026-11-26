@@ -3,7 +3,6 @@
 ![Docker](https://github.com/JosiahBull/Convertium/actions/workflows/docker.yml/badge.svg)
 ![Lint](https://github.com/JosiahBull/Convertium/actions/workflows/lint.yml/badge.svg)
 ![Test](https://github.com/JosiahBull/Convertium/actions/workflows/test.yml/badge.svg)
-[![codecov](https://codecov.io/gh/JosiahBull/convertium/branch/main/graph/badge.svg?token=HGzsuaBxgi)](https://codecov.io/gh/JosiahBull/convertium)
 
 Convertium is a simple python script which recursively looks for video files in configured directories, then automatically reformats them in a style to minimize Plex transcoding by maximizing compatibility with as many devices as possible. By default files will be automatically reformatted to the following file format:
 ```bash

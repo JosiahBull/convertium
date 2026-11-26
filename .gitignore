@@ -9,5 +9,4 @@ test_tmp/
 .coverage
 *.info
 *.xml
-codecov
 .coverage.*
