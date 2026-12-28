@@ -37,7 +37,7 @@ class TestHealthCheck(unittest.TestCase):
         self.assertTrue(healthcheck.is_timestamp_valid(time.time()))
         self.assertFalse(
             healthcheck.is_timestamp_valid(
-                time.time() - healthcheck.HEALTHCHECK_FAILURE_THRESHHOLD_MINUTES * 60
+                time.time() - healthcheck.HEALTHCHECK_FAILURE_THRESHHOLD_SECONDS
             )
         )
 
@@ -47,7 +47,7 @@ class TestHealthCheck(unittest.TestCase):
         """
         # set invalid timestamp
         current_time = (
-            time.time() - healthcheck.HEALTHCHECK_FAILURE_THRESHHOLD_MINUTES * 60
+            time.time() - healthcheck.HEALTHCHECK_FAILURE_THRESHHOLD_SECONDS
         )
         with open("healthcheck", "w") as f:
             f.write(str(current_time))

@@ -25,7 +25,6 @@ def handler(_signum: int, _frame) -> None:
     """
     Signal handler
     """
-    global process_handle
     if process_handle is not None:
         process_handle.terminate()
     logging.info("Exiting")
